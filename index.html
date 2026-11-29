@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Utah Rustic Furniture by Bradley's | Handcrafted Log, Barnwood &amp; Custom Furniture — Salt Lake City</title>
+  <meta name="description" content="Family-owned in Salt Lake City since 1953. Explore handcrafted Utah-built reclaimed barnwood, rough-cut timber, log furniture, custom cabin builds, and organic mattresses at our 10,000 sq ft showroom." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Utility Announcement Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-left">
+        <span class="heritage-pill">Family-Owned Since 1953</span>
+        <span class="utility-sep hide-sm" aria-hidden="true">·</span>
+        <span class="hide-sm">10,000 Sq Ft SLC Showroom</span>
+        <span class="utility-sep hide-lg" aria-hidden="true">·</span>
+        <span class="hide-lg">Nationwide Freight (No UT Tax Out-of-State)</span>
+      </div>
+      <div class="utility-right">
+        <a href="tel:8014841007" class="utility-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          801-484-1007
+        </a>
+        <span class="utility-sep hide-sm" aria-hidden="true">·</span>
+        <a href="#showroom" class="utility-link hide-sm">2255 S 300 W, SLC</a>
+        <span class="utility-sep hide-md" aria-hidden="true">·</span>
+        <span class="hours-status hide-md" id="liveHoursBadge">Mon–Thu 10–6 · Fri–Sat 10–4</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Primary Sticky Header & Mega Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="Utah Rustic Furniture by Bradley's Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="36" height="36" viewBox="0 0 40 40" fill="none">
+            <rect x="1" y="1" width="38" height="38" rx="8" fill="#1E2E1D" stroke="#A66332" stroke-opacity="0.4"/>
+            <!-- Subtle Bradley's Heritage Crescent Moon -->
+            <path d="M28.5 11.5A4.8 4.8 0 0 1 22.8 17.2A4.8 4.8 0 1 0 28.5 11.5Z" fill="#D8A75E"/>
+            <!-- Wasatch Pine Silhouette -->
+            <path d="M18.5 9L12.5 19H16L10.5 27.5H26.5L21 19H24.5L18.5 9Z" fill="#F9F6F1"/>
+            <rect x="17.2" y="27.5" width="2.6" height="4.5" fill="#D8A75E"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Utah Rustic Furniture</span>
+          <span class="brand-sub">by Bradley’s · Est. 1953</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <div class="nav-item has-mega">
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="megaRooms">
+            Shop by Room
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="mega-menu" id="megaRooms">
+            <div class="mega-grid">
+              <div class="mega-col">
+                <span class="mega-heading">Bedroom &amp; Sleep</span>
+                <a href="#catalog" data-filter-room="bedroom">Log &amp; Barnwood Bedrooms</a>
+                <a href="#catalog" data-filter-room="bedroom">Wood, Metal &amp; Fabric Beds</a>
+                <a href="#catalog" data-filter-room="bunk">Rustic Bunkbeds &amp; Youth</a>
+                <a href="#catalog" data-filter-room="custom">Custom Wall Beds (Murphy)</a>
+                <a href="#catalog" data-filter-room="accents">Rustic Comforters &amp; Bedding</a>
+              </div>
+              <div class="mega-col">
+                <span class="mega-heading">Living &amp; Dining</span>
+                <a href="#catalog" data-filter-room="dining">Rustic Dining Sets</a>
+                <a href="#catalog" data-filter-room="living">Living Room &amp; Sofa Sets</a>
+                <a href="#catalog" data-filter-room="living">Rustic TV Stands &amp; Media</a>
+                <a href="#catalog" data-filter-room="living">Occasional &amp; Coffee Tables</a>
+              </div>
+              <div class="mega-col">
+                <span class="mega-heading">Bath, Office &amp; Cabin Accents</span>
+                <a href="#catalog" data-filter-room="vanity">Rustic Bathroom Vanities</a>
+                <a href="#catalog" data-filter-room="accents">Rustic Home Office</a>
+                <a href="#catalog" data-filter-room="accents">Rustic Lighting &amp; Chandeliers</a>
+                <a href="#catalog" data-filter-room="accents">Accents, Mirrors &amp; Decor</a>
+              </div>
+              <div class="mega-feature">
+                <span class="mega-badge">Utah-Built Custom</span>
+                <h4>Need Exact Cabin Dimensions?</h4>
+                <p>Most Utah-built pieces can be tailored in width, height, or drawer layout—often at no extra cost.</p>
+                <a href="#custom-studio" class="mega-cta">Explore Custom Builds →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="#catalog" class="nav-link">Collections</a>
+        <a href="#custom-studio" class="nav-link">Custom</a>
+        <a href="#mattresses" class="nav-link">Mattresses</a>
+        <a href="#shipping" class="nav-link">Delivery</a>
+        <a href="#story" class="nav-link">Our Story</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="searchToggleBtn" aria-label="Search catalog">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+
+        <button type="button" class="quote-btn" id="openQuoteDrawerBtn" aria-label="Open Custom Quote List">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          <span class="quote-btn-label">Quote</span>
+          <span class="quote-count" id="quoteCountBadge">0</span>
+        </button>
+
+        <a href="#showroom" class="btn btn-primary btn-sm hide-lg">Visit Showroom</a>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Expandable Search Bar -->
+    <div class="search-drawer" id="searchDrawer" hidden>
+      <div class="container search-drawer-inner">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="search" id="globalSearchInput" placeholder="Search barnwood beds, Rugged Canyon, bunkbeds, vanities, leather sofas..." autocomplete="off" />
+        <button type="button" class="btn btn-ghost btn-sm" id="searchCloseBtn">Close</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" hidden>
+    <div class="mobile-drawer-backdrop" id="mobileDrawerBackdrop"></div>
+    <div class="mobile-drawer-panel" role="dialog" aria-label="Mobile navigation">
+      <div class="mobile-drawer-header">
+        <span class="brand-name">Utah Rustic Furniture</span>
+        <button type="button" class="icon-btn" id="mobileDrawerClose" aria-label="Close menu">✕</button>
+      </div>
+      <div class="mobile-drawer-links">
+        <a href="#rooms" class="mobile-link">Shop by Room</a>
+        <a href="#catalog" class="mobile-link">Featured Collections</a>
+        <a href="#custom-studio" class="mobile-link">Custom Builds &amp; Finishes</a>
+        <a href="#mattresses" class="mobile-link">Sleep with Nature Mattresses</a>
+        <a href="#shipping" class="mobile-link">Delivery &amp; Freight Rates</a>
+        <a href="#story" class="mobile-link">Our Story Since 1953</a>
+        <a href="#showroom" class="mobile-link">Salt Lake City Showroom</a>
+      </div>
+      <div class="mobile-drawer-footer">
+        <p class="mobile-contact-line"><strong>Showroom:</strong> 2255 S 300 W, Salt Lake City, UT 84115</p>
+        <p class="mobile-contact-line"><strong>Hours:</strong> Mon–Thu 10–6 · Fri–Sat 10–4</p>
+        <a href="tel:8014841007" class="btn btn-primary btn-full">Call 801-484-1007</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-media">
+        <img src="assets/images/hero-bedroom.jpg" alt="Handcrafted Utah reclaimed barnwood and rough-cut timber king bed in a sunlit Park City mountain bedroom" />
+        <div class="hero-scrim"></div>
+      </div>
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <div class="eyebrow-row">
+            <span class="eyebrow">Rocky Mountain Craftsmanship</span>
+            <span class="eyebrow-divider"></span>
+            <span class="eyebrow">Salt Lake City &amp; Nationwide</span>
+          </div>
+          <h1>Heirloom Rustic Furniture, Built to Outlast Generations.</h1>
+          <p class="hero-lead">
+            For over 70 years, Bradley’s family showroom has paired top mountain-lodge makers with local Utah builders—crafting custom reclaimed barnwood, rough-cut timber, and peeled-log furniture tailored to your home at honest family pricing.
+          </p>
+          <div class="hero-ctas">
+            <a href="#catalog" class="btn btn-accent btn-lg">Explore Collections</a>
+            <a href="#custom-studio" class="btn btn-outline-light btn-lg">Request a Custom Quote</a>
+          </div>
+          <div class="hero-proof">
+            <div class="proof-item">
+              <strong>1953</strong>
+              <span>3rd-Gen Family Owned</span>
+            </div>
+            <div class="proof-divider"></div>
+            <div class="proof-item">
+              <strong>10,000 sq ft</strong>
+              <span>Salt Lake City Showroom</span>
+            </div>
+            <div class="proof-divider"></div>
+            <div class="proof-item">
+              <strong>4–6 Weeks</strong>
+              <span>Local Utah Custom Builds</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust & Value Pillars Strip -->
+    <section class="trust-strip" aria-label="Why Utah Rustic Furniture">
+      <div class="container trust-grid">
+        <div class="trust-card">
+          <span class="trust-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </span>
+          <div>
+            <h3>Local Utah Timber Builders</h3>
+            <p>Rocky Mountain rough-cut solid wood, reclaimed barnwood, lodgepole pine &amp; solid aspen.</p>
+          </div>
+        </div>
+        <div class="trust-card">
+          <span class="trust-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+          </span>
+          <div>
+            <h3>Tailored to Your Exact Space</h3>
+            <p>Adjust widths, drawer layouts, hardware &amp; stains—often at no extra charge on Utah builds.</p>
+          </div>
+        </div>
+        <div class="trust-card">
+          <span class="trust-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          </span>
+          <div>
+            <h3>In-House Crew &amp; US Freight</h3>
+            <p>$99 SLC Valley &amp; $179 Park City delivery, plus insured nationwide freight with no UT sales tax.</p>
+          </div>
+        </div>
+        <div class="trust-card">
+          <span class="trust-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </span>
+          <div>
+            <h3>Zero-Pressure Family Service</h3>
+            <p>Work directly with Matt &amp; our team by showroom visit, phone, or itemized email invoice.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop By Room Visual Grid -->
+    <section class="section" id="rooms">
+      <div class="container">
+        <div class="section-header split">
+          <div>
+            <span class="section-kicker">Curated Departments</span>
+            <h2>Shop Every Room of Your Mountain Home</h2>
+          </div>
+          <p class="section-intro">
+            All 16 showroom departments organized clearly—from Utah-built barnwood bedrooms and bunk rooms to American-made leather sofas and custom bathroom vanities.
+          </p>
+        </div>
+
+        <div class="room-bento">
+          <button type="button" class="room-tile room-tile-large" data-jump-room="bedroom">
+            <img src="assets/images/hero-bedroom.jpg" alt="Log and barnwood bedroom sets" loading="lazy" />
+            <div class="room-tile-overlay">
+              <span class="room-count">Beds from $269 · Utah Barnwood from $999</span>
+              <h3>Log &amp; Barnwood Bedrooms</h3>
+              <p>Rough-cut timber, reclaimed barnwood, peeled log, hardwood, metal &amp; fabric beds.</p>
+              <span class="room-cta">Browse Bedroom →</span>
+            </div>
+          </button>
+
+          <button type="button" class="room-tile" data-jump-room="dining">
+            <img src="assets/images/pc-dining.jpg" alt="Handcrafted rustic dining table and chairs in a Park City mountain-modern home" loading="lazy" />
+            <div class="room-tile-overlay">
+              <span class="room-count">Custom Lengths 60"–120"</span>
+              <h3>Rustic Dining Sets</h3>
+              <span class="room-cta">Browse Dining →</span>
+            </div>
+          </button>
+
+          <button type="button" class="room-tile" data-jump-room="living">
+            <img src="assets/images/pc-sofa.jpg" alt="Custom leather sectional sofa in a Park City mountain-modern great room" loading="lazy" />
+            <div class="room-tile-overlay">
+              <span class="room-count">US-Made Leather &amp; Media Consoles</span>
+              <h3>Living Room, Sofas &amp; TV Stands</h3>
+              <span class="room-cta">Browse Living →</span>
+            </div>
+          </button>
+
+          <button type="button" class="room-tile" data-jump-room="bunk">
+            <img src="assets/images/pc-wall-bed.jpg" alt="Custom snow-fence barnwood wall bed and rustic bunk rooms in Park City" loading="lazy" />
+            <div class="room-tile-overlay">
+              <span class="room-count">Cabin Guest &amp; Youth Rooms</span>
+              <h3>Bunkbeds, Youth &amp; Wall Beds</h3>
+              <span class="room-cta">Browse Bunkbeds →</span>
+            </div>
+          </button>
+
+          <button type="button" class="room-tile" data-jump-room="vanity">
+            <img src="assets/images/pc-vanity.jpg" alt="Reclaimed barnwood double bathroom vanity in a Park City luxury spa bath" loading="lazy" />
+            <div class="room-tile-overlay">
+              <span class="room-count">Custom Plumbing Cutouts</span>
+              <h3>Bathroom Vanities</h3>
+              <span class="room-cta">Browse Vanities →</span>
+            </div>
+          </button>
+
+          <button type="button" class="room-tile" data-jump-room="accents">
+            <img src="assets/images/craft-workshop.jpg" alt="Rustic home office, lighting, bedding and custom builds" loading="lazy" />
+            <div class="room-tile-overlay">
+              <span class="room-count">Office · Lighting · Bedding · Decor</span>
+              <h3>Office, Lighting &amp; Cabin Accents</h3>
+              <span class="room-cta">Browse Accents →</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Featured Collections & Catalog -->
+    <section class="section section-tinted" id="catalog">
+      <div class="container">
+        <div class="section-header split">
+          <div>
+            <span class="section-kicker">Transparent Starting Prices &amp; Custom Quotes</span>
+            <h2>Signature Collections &amp; Showroom Favorites</h2>
+          </div>
+          <p class="section-intro">
+            Configure sizes and finish tiers on any piece to estimate pricing, then add items to your personal Quote List for an itemized email invoice from our Salt Lake City team.
+          </p>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="filter-pills" role="tablist" aria-label="Filter collections by room" id="roomFilterBar">
+            <button type="button" class="filter-pill is-active" data-room="all">All Collections</button>
+            <button type="button" class="filter-pill" data-room="bedroom">Bedroom</button>
+            <button type="button" class="filter-pill" data-room="dining">Dining</button>
+            <button type="button" class="filter-pill" data-room="living">Living &amp; TV Stands</button>
+            <button type="button" class="filter-pill" data-room="bunk">Bunk &amp; Wall Beds</button>
+            <button type="button" class="filter-pill" data-room="vanity">Bath Vanities</button>
+            <button type="button" class="filter-pill" data-room="accents">Office &amp; Accents</button>
+          </div>
+          <div class="catalog-search-inline">
+            <input type="search" id="catalogSearchInput" placeholder="Search collections, woods, pieces..." aria-label="Filter catalog items" />
+            <span class="results-count" id="catalogResultsCount">12 collections</span>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <!-- Populated dynamically by app.js from data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Custom Craftsmanship, Woods & Finish Swatch Studio -->
+    <section class="section" id="custom-studio">
+      <div class="container">
+        <div class="custom-layout">
+          <div class="custom-editorial">
+            <span class="section-kicker">Bespoke Utah Craftsmanship</span>
+            <h2>Built to Your Sketch, Dimensions &amp; Finish</h2>
+            <p class="lead-p">
+              Have a narrow Park City loft, an oversized great room, or a rough napkin sketch of your dream media console? Send us basic dimensions and inspiration photos—our local Utah builders craft custom reclaimed barnwood and rough-cut timber pieces in <strong>4–6 weeks</strong> (8–12 weeks for Amish &amp; out-of-state heirloom lines).
+            </p>
+
+            <!-- Interactive Finish Pricing Explorer -->
+            <div class="finish-box">
+              <div class="finish-box-header">
+                <h3>Transparent Finish &amp; Stain Pricing</h3>
+                <span class="finish-note">Click any tier to preview typical finish look &amp; pricing</span>
+              </div>
+              <div class="finish-tiers" id="finishTierSelector">
+                <button type="button" class="finish-tier is-active" data-tier="standard">
+                  <span class="swatch-row">
+                    <span class="swatch" style="background:#7A5333"></span>
+                    <span class="swatch" style="background:#563822"></span>
+                    <span class="swatch" style="background:#9C734B"></span>
+                  </span>
+                  <strong>All-Over or Two-Tone Stain</strong>
+                  <span class="tier-price">Included in Base Price</span>
+                </button>
+                <button type="button" class="finish-tier" data-tier="custom">
+                  <span class="swatch-row">
+                    <span class="swatch" style="background:#4A3525"></span>
+                    <span class="swatch" style="background:#6E5742"></span>
+                    <span class="swatch" style="background:#8D6E52"></span>
+                  </span>
+                  <strong>Custom &amp; Shaded Finishes</strong>
+                  <span class="tier-price">+5% Upgrade</span>
+                </button>
+                <button type="button" class="finish-tier" data-tier="roughcut">
+                  <span class="swatch-row">
+                    <span class="swatch" style="background:#624835"></span>
+                    <span class="swatch" style="background:#7A6655"></span>
+                    <span class="swatch" style="background:#3F2D20"></span>
+                  </span>
+                  <strong>Upgraded Rough-Cut Stains</strong>
+                  <span class="tier-price">+10% Upgrade</span>
+                </button>
+                <button type="button" class="finish-tier" data-tier="painted">
+                  <span class="swatch-row">
+                    <span class="swatch" style="background:#3A493A"></span>
+                    <span class="swatch" style="background:#D8CFC2"></span>
+                    <span class="swatch" style="background:#2A2B2D"></span>
+                  </span>
+                  <strong>Solid &amp; Distressed Paints</strong>
+                  <span class="tier-price">+15% Upgrade</span>
+                </button>
+              </div>
+              <p class="finish-detail-copy" id="finishDetailCopy">
+                Standard hand-rubbed all-over or two-tone rustic stains showcase natural Rocky Mountain grain and knots at no extra cost. Stop by our showroom to inspect physical wood boards in natural light.
+              </p>
+            </div>
+
+            <!-- Wood Species Tags -->
+            <div class="woods-block">
+              <h4>Signature Wood Species Available</h4>
+              <div class="wood-chips">
+                <span class="wood-chip">Reclaimed Barnwood</span>
+                <span class="wood-chip">Rocky Mountain Rough-Cut</span>
+                <span class="wood-chip">Lodgepole Pine (Bark-On / Peeled)</span>
+                <span class="wood-chip">Solid Aspen</span>
+                <span class="wood-chip">Mountain Alder</span>
+                <span class="wood-chip">American Solid Oak</span>
+                <span class="wood-chip">Black Walnut &amp; Maple</span>
+                <span class="wood-chip">Parota, Mango &amp; Acacia</span>
+              </div>
+              <p class="transparency-note">
+                <strong>Honest Craftsmanship Note:</strong> Real solid timber naturally carries knots, checks, and grain character that make each piece one of a kind. To prevent seasonal warping in dry Mountain West climates, builders often use furniture-grade plywood/MDF on unseen back panels and drawer bottoms—100% solid-wood upgrades are gladly quoted upon request.
+              </p>
+            </div>
+          </div>
+
+          <!-- Custom Quote Builder Form Card -->
+          <div class="custom-form-card">
+            <div class="custom-card-media">
+              <img src="assets/images/craft-workshop.jpg" alt="Utah woodworker bench with reclaimed barnwood and stain samples" loading="lazy" />
+              <span class="media-caption">Utah-Built · 4–6 Week Typical Lead Time</span>
+            </div>
+            <div class="custom-card-body">
+              <h3>Start a Custom Build or Sketch Quote</h3>
+              <p class="form-sub">Tell us your target dimensions or describe your piece. No payment needed today—we’ll email an itemized quote and finish options.</p>
+              <form id="customQuoteForm" class="quote-form">
+                <div class="form-row-2">
+                  <label class="field">
+                    <span>Your Name *</span>
+                    <input type="text" name="name" required placeholder="Alex Morgan" />
+                  </label>
+                  <label class="field">
+                    <span>Email or Phone *</span>
+                    <input type="text" name="contact" required placeholder="alex@example.com or 801-..." />
+                  </label>
+                </div>
+                <div class="form-row-2">
+                  <label class="field">
+                    <span>Furniture Type</span>
+                    <select name="pieceType">
+                      <option>Custom Bedroom Set / Bed</option>
+                      <option>Custom Dining Table &amp; Chairs</option>
+                      <option>Reclaimed Barnwood TV Stand</option>
+                      <option>Custom Bathroom Vanity</option>
+                      <option>Custom Bunkbed or Wall Bed</option>
+                      <option>Home Office Desk / Bookshelf</option>
+                      <option>Other Custom Sketch</option>
+                    </select>
+                  </label>
+                  <label class="field">
+                    <span>Preferred Wood / Style</span>
+                    <select name="wood">
+                      <option>Reclaimed Barnwood</option>
+                      <option>Rocky Mountain Rough-Cut</option>
+                      <option>Peeled Lodgepole Pine / Aspen</option>
+                      <option>Solid Oak / Walnut / Alder</option>
+                      <option>Not Sure — Recommend Best Fit</option>
+                    </select>
+                  </label>
+                </div>
+                <label class="field">
+                  <span>Approximate Dimensions, Finish &amp; Notes</span>
+                  <textarea name="notes" rows="3" placeholder="e.g., 78&quot; W x 20&quot; D x 32&quot; H barnwood TV stand, two-tone stain, iron rod pulls, delivery to Park City..."></textarea>
+                </label>
+                <div class="file-attach-row">
+                  <label class="file-attach-label">
+                    <input type="file" id="sketchFileInput" accept="image/*,.pdf" />
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
+                    <span id="sketchFileLabel">Attach rough sketch or inspiration photo (optional)</span>
+                  </label>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Request Itemized Quote</button>
+                <p class="form-footnote">Direct orders &amp; quotes: <a href="mailto:Orders@UtahRusticFurniture.com">Orders@UtahRusticFurniture.com</a> · <a href="tel:8014841007">801-484-1007</a></p>
+              </form>
+              <div class="form-success" id="customQuoteSuccess" hidden>
+                <div class="success-icon">✓</div>
+                <h4>Quote Request Prepared!</h4>
+                <p id="customQuoteSummary"></p>
+                <div class="success-actions">
+                  <a href="#" id="customMailtoLink" class="btn btn-accent btn-sm">Open in Email App</a>
+                  <button type="button" id="customCopyBtn" class="btn btn-ghost btn-sm">Copy Summary</button>
+                  <button type="button" id="customResetBtn" class="btn btn-ghost btn-sm">New Request</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sister Brand Feature: Sleep with Nature Organic Mattresses -->
+    <section class="section section-sage" id="mattresses">
+      <div class="container">
+        <div class="mattress-split">
+          <div class="mattress-media">
+            <img src="assets/images/mattress-organic.jpg" alt="Sleep with Nature 100% natural and organic luxury mattress on a solid timber bed frame" loading="lazy" />
+          </div>
+          <div class="mattress-copy">
+            <span class="section-kicker">Inside Our Salt Lake City Showroom</span>
+            <h2>Sleep with Nature™ — Utah’s Largest Natural &amp; Organic Mattress Collection</h2>
+            <p class="lead-p">
+              Pair your handcrafted log or barnwood bed with a mattress built to the same honest standard. Through our sister sleep department, <strong>Bradley’s Sleep Etc.</strong>, test Utah’s largest selection of 100% natural latex, organic wool, and unbleached organic cotton mattresses alongside trusted <strong>Serta</strong> models—all under one roof.
+            </p>
+            <ul class="check-list">
+              <li>100% natural &amp; organic wool, cotton, and botanical latex options—no harsh chemical off-gassing</li>
+              <li>Custom cabin &amp; bunkbed mattress sizing (including Twin XL, Full, Queen, King &amp; Cal King)</li>
+              <li>Convenient old-mattress removal ($20) with local white-glove bedroom delivery</li>
+            </ul>
+            <div class="mattress-actions">
+              <button type="button" class="btn btn-primary" data-add-mattress-quote>Add Mattress Consultation to Quote</button>
+              <a href="http://www.saltlakemattress.com/" target="_blank" rel="noopener" class="btn btn-outline-dark">Explore SaltLakeMattress.com ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Delivery & Nationwide Freight Estimator -->
+    <section class="section" id="shipping">
+      <div class="container">
+        <div class="section-header split">
+          <div>
+            <span class="section-kicker">Local Crew &amp; Insured US Freight</span>
+            <h2>Simple, Transparent Delivery Across Utah &amp; Nationwide</h2>
+          </div>
+          <p class="section-intro">
+            Whether we’re furnishing a Park City retreat with our own two-man truck or crating a solid barnwood dining set to the East Coast, you’ll know exact costs upfront.
+          </p>
+        </div>
+
+        <div class="shipping-grid">
+          <div class="shipping-calc-card">
+            <h3>Estimate Your Delivery</h3>
+            <div class="calc-tabs" role="tablist">
+              <button type="button" class="calc-tab is-active" data-ship-mode="local">Utah Local Delivery</button>
+              <button type="button" class="calc-tab" data-ship-mode="longhaul">Long-Haul Truck</button>
+              <button type="button" class="calc-tab" data-ship-mode="freight">Nationwide Freight</button>
+            </div>
+
+            <!-- Local Mode -->
+            <div class="calc-panel" id="shipPanelLocal">
+              <label class="field">
+                <span>Select Your Utah Area</span>
+                <select id="localZoneSelect">
+                  <option value="99|Salt Lake Valley (In-House Crew)|Tue/Thu 1-man or Sat 2-man delivery">Salt Lake Valley — $99</option>
+                  <option value="179|Park City &amp; Hideout|White-glove mountain home delivery">Park City / Hideout — $179</option>
+                  <option value="199|Ogden, Provo, Tooele, Heber &amp; Kamas|Starting rate for Wasatch Back &amp; Front">Ogden / Provo / Tooele / Heber / Kamas — $199+</option>
+                </select>
+              </label>
+              <div class="calc-checkboxes">
+                <label class="checkbox-row">
+                  <input type="checkbox" id="optSetup" />
+                  <span>Include furniture assembly &amp; setup <strong>(from $10)</strong></span>
+                </label>
+                <label class="checkbox-row">
+                  <input type="checkbox" id="optMattressRemoval" />
+                  <span>Old mattress haul-away &amp; removal <strong>(+$20)</strong></span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Long-Haul Mode -->
+            <div class="calc-panel" id="shipPanelLonghaul" hidden>
+              <label class="field">
+                <span>One-Way Distance from Salt Lake City (Miles)</span>
+                <div class="range-row">
+                  <input type="range" id="longhaulMiles" min="40" max="450" step="10" value="120" />
+                  <strong id="longhaulMilesReadout">120 mi</strong>
+                </div>
+              </label>
+              <p class="calc-hint">Dedicated two-man Bradley’s truck at <strong>$5 per mile (one-way)</strong>—ideal for full-cabin multi-room orders across Utah, Wyoming, Idaho &amp; Montana.</p>
+            </div>
+
+            <!-- Nationwide Freight Mode -->
+            <div class="calc-panel" id="shipPanelFreight" hidden>
+              <label class="field">
+                <span>Estimated Order Size</span>
+                <select id="freightSizeSelect">
+                  <option value="300|Single Piece / Palletized Curbside|3–15 business days insured LTL transit">Single Piece (Vanity, TV Stand, Nightstands) — from $300</option>
+                  <option value="475|Full Bedroom or Dining Set|Insured specialized furniture carrier">Full Bedroom or Dining Set — est. $450–$650</option>
+                  <option value="750|Multi-Room Cabin Order|Consolidated insured freight savings">Multi-Room / Whole Cabin — custom freight quote</option>
+                </select>
+              </label>
+              <div class="tax-callout">
+                <strong>Out-of-State Advantage:</strong> Out-of-state deliveries ship with <strong>0% Utah sales tax</strong>, frequently offsetting a large portion of insured freight!
+              </div>
+            </div>
+
+            <div class="calc-result">
+              <div>
+                <span class="calc-result-label" id="shipResultLabel">Salt Lake Valley (In-House Crew)</span>
+                <span class="calc-result-note" id="shipResultNote">Tue/Thu 1-man or Sat 2-man delivery</span>
+              </div>
+              <div class="calc-result-price" id="shipResultPrice">$99</div>
+            </div>
+          </div>
+
+          <!-- Delivery Highlights & How Ordering Works -->
+          <div class="ordering-steps-card">
+            <span class="section-kicker">How Ordering Works</span>
+            <h3>Personal Attention from Quote to Delivery</h3>
+            <p class="steps-intro">
+              Because nearly every timber piece is handcrafted and finished to your exact specifications, we don’t rush you through an impersonal checkout cart. Instead, we guide your order personally:
+            </p>
+            <ol class="process-list">
+              <li>
+                <span class="step-num">01</span>
+                <div>
+                  <strong>Explore &amp; Build Your Quote List</strong>
+                  <p>Browse online or visit our 10,000 sq ft Salt Lake City showroom to inspect wood species, stains, and leathers in person.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">02</span>
+                <div>
+                  <strong>Receive an Itemized Email Invoice</strong>
+                  <p>We confirm exact dimensions, wood finish, hardware, lead time (4–6 wks local / 8–12 wks Amish), and shipping cost with zero hidden fees.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">03</span>
+                <div>
+                  <strong>Easy Card Payment &amp; Scheduled Delivery</strong>
+                  <p>Pay conveniently in-showroom or over the phone with any major credit/debit card, then track your build right to your doorstep.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Family Heritage Story & Verified Reviews -->
+    <section class="section section-dark" id="story">
+      <div class="container">
+        <div class="story-grid">
+          <div class="story-copy">
+            <span class="section-kicker kicker-light">Three Generations in Salt Lake City</span>
+            <h2>Over 70 Years of Honest Family Furniture</h2>
+            <p>
+              Our story began in downtown Salt Lake City in <strong>1953</strong>, when founder <strong>Ralph Bradley</strong> opened his doors with a straightforward promise: solid craftsmanship, neighborly honesty, and zero high-pressure sales tactics.
+            </p>
+            <p>
+              From expanding into a 40,000 sq ft Murray Sleep Center in the late 1970s to opening our South Salt Lake showroom in <strong>1991</strong>, Bradley’s has remained fiercely family-run—led by owners <strong>Chad &amp; Lesa Downs</strong> since 1997 and managed for over 20 years by their son, <strong>Matt Downs</strong>.
+            </p>
+            <div class="timeline-strip">
+              <div class="timeline-node">
+                <strong>1953</strong>
+                <span>Ralph Bradley opens in downtown SLC</span>
+              </div>
+              <div class="timeline-node">
+                <strong>1991</strong>
+                <span>South Salt Lake showroom opens</span>
+              </div>
+              <div class="timeline-node">
+                <strong>1997</strong>
+                <span>Chad &amp; Lesa Downs take the helm</span>
+              </div>
+              <div class="timeline-node">
+                <strong>Today</strong>
+                <span>Matt Downs &amp; local Utah builders</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="reviews-column">
+            <div class="reviews-header">
+              <div>
+                <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <h3>Trusted by Utah &amp; Park City Homeowners</h3>
+              </div>
+              <a href="https://g.page/r/CQQ2p54xAoREEBE/review" target="_blank" rel="noopener" class="btn btn-outline-light btn-sm">Leave a Google Review ↗</a>
+            </div>
+            <div class="review-cards">
+              <blockquote class="review-card">
+                <p>“Furnished our entire Park City cabin through Matt and the Bradley’s team. Zero pushy sales vibe—they helped us tweak dresser widths to fit tight loft walls and the rough-cut craftsmanship is stunning.”</p>
+                <footer>— Park City Cabin Owner · <span>Verified Showroom Customer</span></footer>
+              </blockquote>
+              <blockquote class="review-card">
+                <p>“We couldn’t believe the value on Utah-built solid barnwood furniture compared to resort-town boutiques. Delivery to Heber was smooth, on time, and assembled cleanly in our bedroom.”</p>
+                <footer>— Wasatch Back Homeowner · <span>Bedroom &amp; Dining Order</span></footer>
+              </blockquote>
+              <blockquote class="review-card">
+                <p>“Came in looking for a log bed and ended up finding the most comfortable natural organic mattress in the Sleep with Nature room too. A rare third-generation Salt Lake City gem.”</p>
+                <footer>— Salt Lake City Family · <span>Bedroom &amp; Organic Mattress</span></footer>
+              </blockquote>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Showroom, Hours, Map & Direct Contact -->
+    <section class="section" id="showroom">
+      <div class="container">
+        <div class="showroom-grid">
+          <div class="showroom-info">
+            <span class="section-kicker">Visit Our 10,000 Sq Ft Showroom</span>
+            <h2>Experience the Wood, Leather &amp; Finishes in Person</h2>
+            <p class="lead-p">
+              Conveniently located in South Salt Lake, just off the <strong>I-15 2100 South Exit</strong> and immediately north of the large RC Willey. Walk through our full rustic collections and organic mattress gallery—no appointment required.
+            </p>
+
+            <div class="info-cards">
+              <div class="info-card">
+                <span class="info-label">Showroom Address</span>
+                <strong>2255 S 300 W<br />Salt Lake City, UT 84115</strong>
+                <a href="https://maps.google.com/?q=2255+S+300+W,+Salt+Lake+City,+UT+84115" target="_blank" rel="noopener" class="text-link">Get Directions in Google Maps ↗</a>
+              </div>
+              <div class="info-card">
+                <span class="info-label">Showroom Hours</span>
+                <strong>Mon – Thu: 10:00 AM – 6:00 PM<br />Fri – Sat: 10:00 AM – 4:00 PM</strong>
+                <span class="muted-note">Closed Sundays</span>
+              </div>
+              <div class="info-card info-card-wide">
+                <div>
+                  <span class="info-label">Direct Showroom Phone</span>
+                  <strong><a href="tel:8014841007" class="phone-big">801-484-1007</a></strong>
+                </div>
+                <div class="email-stack">
+                  <span class="info-label">Orders &amp; General Inquiries</span>
+                  <a href="mailto:Orders@UtahRusticFurniture.com" class="text-link">Orders@UtahRusticFurniture.com</a>
+                  <a href="mailto:Info@UtahRusticFurniture.com" class="text-link">Info@UtahRusticFurniture.com</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="showroom-map-wrap">
+            <div class="map-frame">
+              <svg viewBox="0 0 640 360" class="showroom-vector-map" role="img" aria-label="Map of Utah Rustic Furniture Showroom at 2255 S 300 W, Salt Lake City, just off I-15 Exit 2100 South and north of RC Willey">
+                <rect width="640" height="360" fill="#EFEAE0"/>
+                <!-- Subtle topographic / city blocks -->
+                <g fill="#E6DFD2">
+                  <rect x="20" y="20" width="120" height="82" rx="6"/>
+                  <rect x="195" y="20" width="150" height="82" rx="6"/>
+                  <rect x="378" y="20" width="140" height="82" rx="6"/>
+                  <rect x="545" y="20" width="80" height="82" rx="6"/>
+                  <rect x="195" y="138" width="150" height="90" rx="6"/>
+                  <rect x="378" y="138" width="140" height="106" rx="6"/>
+                  <rect x="545" y="138" width="80" height="106" rx="6"/>
+                  <rect x="195" y="256" width="150" height="84" rx="6"/>
+                  <rect x="378" y="264" width="140" height="76" rx="6"/>
+                  <rect x="545" y="264" width="80" height="76" rx="6"/>
+                </g>
+                <!-- I-15 Highway Corridor -->
+                <path d="M162 0 L162 360" stroke="#D1C6B4" stroke-width="26"/>
+                <path d="M162 0 L162 360" stroke="#A66332" stroke-width="3" stroke-dasharray="10 8" opacity="0.65"/>
+                <!-- 2100 South Arterial -->
+                <path d="M0 118 L640 118" stroke="#FFFFFF" stroke-width="18"/>
+                <path d="M0 118 L640 118" stroke="#C8B9A3" stroke-width="1.5"/>
+                <!-- 300 West Arterial -->
+                <path d="M360 0 L360 360" stroke="#FFFFFF" stroke-width="14"/>
+                <path d="M360 0 L360 360" stroke="#C8B9A3" stroke-width="1.5"/>
+                <!-- State Street -->
+                <path d="M532 0 L532 360" stroke="#FFFFFF" stroke-width="10"/>
+                <!-- 2400 South -->
+                <path d="M0 248 L640 248" stroke="#FFFFFF" stroke-width="10"/>
+
+                <!-- I-15 Highway Shield -->
+                <g transform="translate(142, 46)">
+                  <rect width="40" height="26" rx="5" fill="#1E2E1D"/>
+                  <text x="20" y="17" text-anchor="middle" fill="#F9F6F1" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700">I-15</text>
+                </g>
+                <!-- Exit Badge -->
+                <g transform="translate(184, 96)">
+                  <rect width="122" height="22" rx="4" fill="#7A4E2D"/>
+                  <text x="61" y="14.5" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="700">2100 S EXIT</text>
+                </g>
+
+                <!-- Street Labels -->
+                <text x="444" y="122" fill="#5C544B" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700" letter-spacing="0.06em">2100 SOUTH</text>
+                <text x="348" y="328" fill="#5C544B" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700" letter-spacing="0.06em" transform="rotate(-90 348 328)">300 WEST</text>
+                <text x="520" y="328" fill="#7A7065" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="600" transform="rotate(-90 520 328)">STATE ST</text>
+
+                <!-- RC Willey Landmark South of Showroom -->
+                <g transform="translate(384, 274)">
+                  <rect width="128" height="40" rx="6" fill="#DDD4C5" stroke="#C5B9A5"/>
+                  <text x="64" y="18" text-anchor="middle" fill="#5C544B" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700">RC Willey</text>
+                  <text x="64" y="31" text-anchor="middle" fill="#7A7065" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5">(Just South of Us)</text>
+                </g>
+
+                <!-- Utah Rustic Furniture Showroom Pin & Callout -->
+                <circle cx="388" cy="186" r="24" fill="#1E2E1D" opacity="0.14"/>
+                <circle cx="388" cy="186" r="12" fill="#1E2E1D" stroke="#F9F6F1" stroke-width="3"/>
+                <circle cx="388" cy="186" r="4" fill="#D8A75E"/>
+
+                <g transform="translate(408, 148)">
+                  <rect width="206" height="72" rx="10" fill="#1E2E1D" filter="drop-shadow(0 8px 18px rgba(22,35,21,0.22))"/>
+                  <text x="14" y="24" fill="#D8A75E" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="700" letter-spacing="0.08em">10,000 SQ FT SHOWROOM</text>
+                  <text x="14" y="44" fill="#FFFFFF" font-family="Fraunces, Georgia, serif" font-size="15" font-weight="500">Utah Rustic Furniture</text>
+                  <text x="14" y="60" fill="#C8C1B6" font-family="Plus Jakarta Sans, sans-serif" font-size="11">2255 S 300 W · Salt Lake City</text>
+                </g>
+
+                <!-- Compass Rose -->
+                <g transform="translate(52, 304)">
+                  <circle cx="0" cy="0" r="20" fill="#F9F6F1" stroke="#D3C8B7"/>
+                  <path d="M0 -12 L4 0 L0 -3 L-4 0 Z" fill="#1E2E1D"/>
+                  <text x="0" y="13" text-anchor="middle" fill="#5C544B" font-family="Plus Jakarta Sans, sans-serif" font-size="9" font-weight="700">N</text>
+                </g>
+              </svg>
+            </div>
+            <div class="map-caption-bar">
+              <span><strong>Easy Access:</strong> I-15 2100 S Exit · Just North of RC Willey</span>
+              <div class="map-caption-links">
+                <a href="https://maps.google.com/?q=2255+S+300+W,+Salt+Lake+City,+UT+84115" target="_blank" rel="noopener" class="text-link">Google Maps ↗</a>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=2255+S+300+W+Salt+Lake+City+UT+84115" target="_blank" rel="noopener" class="text-link">360° Tour ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modern Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-lockup footer-lockup">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 40 40" fill="none">
+                <rect x="1" y="1" width="38" height="38" rx="8" fill="#162315" stroke="#D8A75E" stroke-opacity="0.45"/>
+                <path d="M28.5 11.5A4.8 4.8 0 0 1 22.8 17.2A4.8 4.8 0 1 0 28.5 11.5Z" fill="#D8A75E"/>
+                <path d="M18.5 9L12.5 19H16L10.5 27.5H26.5L21 19H24.5L18.5 9Z" fill="#F9F6F1"/>
+                <rect x="17.2" y="27.5" width="2.6" height="4.5" fill="#D8A75E"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">Utah Rustic Furniture</span>
+              <span class="brand-sub">by Bradley’s Furniture · Est. 1953</span>
+            </span>
+          </div>
+          <p class="footer-about">
+            Handcrafted Rocky Mountain rough-cut, reclaimed barnwood, and log furniture alongside Utah’s largest natural &amp; organic mattress collection. Family-owned and operated in Salt Lake City for over 70 years.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Furniture Rooms</h4>
+          <a href="#catalog" data-filter-room="bedroom">Log &amp; Barnwood Bedrooms</a>
+          <a href="#catalog" data-filter-room="dining">Rustic Dining Sets</a>
+          <a href="#catalog" data-filter-room="living">Living Room &amp; Leather Sofas</a>
+          <a href="#catalog" data-filter-room="bunk">Bunkbeds &amp; Wall Beds</a>
+          <a href="#catalog" data-filter-room="vanity">Bathroom Vanities</a>
+          <a href="#catalog" data-filter-room="accents">Office, Lighting &amp; Bedding</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services &amp; Info</h4>
+          <a href="#custom-studio">Custom Builds &amp; Stain Pricing</a>
+          <a href="#mattresses">Sleep with Nature Mattresses</a>
+          <a href="#shipping">Local Delivery &amp; US Freight</a>
+          <a href="#story">Our Story Since 1953</a>
+          <a href="#showroom">Showroom &amp; Directions</a>
+          <a href="http://www.saltlakemattress.com/" target="_blank" rel="noopener">SaltLakeMattress.com ↗</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Salt Lake City Showroom</h4>
+          <p>2255 S 300 W<br />Salt Lake City, UT 84115</p>
+          <p>Mon–Thu: 10:00 AM – 6:00 PM<br />Fri–Sat: 10:00 AM – 4:00 PM<br />Closed Sundays</p>
+          <p>
+            <a href="tel:8014841007"><strong>801-484-1007</strong></a><br />
+            <a href="mailto:Orders@UtahRusticFurniture.com">Orders@UtahRusticFurniture.com</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Utah Rustic Furniture by Bradley’s. All rights reserved. All major credit &amp; debit cards accepted in-showroom or via phone invoice.</p>
+        <p class="footer-policy-note">Custom-built &amp; special-order furniture items are final sale.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Detail & Configurator Modal -->
+  <div class="modal" id="productModal" hidden>
+    <div class="modal-backdrop" id="productModalBackdrop"></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="productModalClose" aria-label="Close product details">✕</button>
+      <div class="modal-layout" id="productModalBody">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Quote Request Drawer -->
+  <div class="drawer" id="quoteDrawer" hidden>
+    <div class="drawer-backdrop" id="quoteDrawerBackdrop"></div>
+    <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="Custom Quote List">
+      <div class="drawer-header">
+        <div>
+          <h3>Your Custom Quote List</h3>
+          <p>No checkout required—send your list for an itemized Bradley’s invoice.</p>
+        </div>
+        <button type="button" class="icon-btn" id="closeQuoteDrawerBtn" aria-label="Close Quote List">✕</button>
+      </div>
+
+      <div class="drawer-body" id="quoteListItems">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="drawer-footer" id="quoteDrawerFooter">
+        <div class="drawer-summary">
+          <span>Estimated Items Total</span>
+          <strong id="quoteEstimatedTotal">Quote on Request</strong>
+        </div>
+        <p class="drawer-disclaimer">Final quote confirms exact dimensions, stain upgrades, lead time, and delivery or tax-free out-of-state freight.</p>
+        <div class="drawer-actions">
+          <a href="#" id="sendQuoteEmailBtn" class="btn btn-accent btn-full">Email Quote Request to Bradley’s</a>
+          <button type="button" id="copyQuoteListBtn" class="btn btn-outline-dark btn-full">Copy Itemized List</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
