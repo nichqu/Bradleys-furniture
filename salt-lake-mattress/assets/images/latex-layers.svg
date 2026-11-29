@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Sleep with Nature 100% Natural Talalay Latex and Organic Wool Cross-Section">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F2EA"/>
+      <stop offset="100%" stop-color="#E5ECE3"/>
+    </linearGradient>
+    <linearGradient id="cottonTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F3EEE4"/>
+    </linearGradient>
+    <linearGradient id="woolGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F4EFE4"/>
+      <stop offset="100%" stop-color="#E7DEC9"/>
+    </linearGradient>
+    <linearGradient id="talalayGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F1E5C8"/>
+      <stop offset="100%" stop-color="#E3D0A8"/>
+    </linearGradient>
+    <linearGradient id="coreGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D9C398"/>
+      <stop offset="100%" stop-color="#C6AA7A"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#1E2E1D" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bgGrad)"/>
+
+  <!-- Soft Decorative Botanical Rings -->
+  <circle cx="690" cy="95" r="140" fill="#DCE6DA" opacity="0.55"/>
+  <circle cx="95" cy="520" r="120" fill="#EAE2D3" opacity="0.6"/>
+
+  <!-- Header Badge -->
+  <g transform="translate(56, 48)">
+    <rect width="248" height="32" rx="16" fill="#1E2E1D"/>
+    <text x="124" y="20.5" text-anchor="middle" fill="#D8A75E" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4">SLEEP WITH NATURE™ ANATOMY</text>
+  </g>
+  <text x="56" y="114" fill="#1E2E1D" font-family="Georgia, serif" font-size="30" font-weight="600">100% Natural Latex &amp; Organic Wool</text>
+  <text x="56" y="142" fill="#4A433B" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="15">Zero fiberglass socks · Zero synthetic petroleum memory foam · Built in Salt Lake City</text>
+
+  <!-- Isometric / Layered Mattress Cutaway Stack -->
+  <g transform="translate(56, 186)" filter="url(#cardShadow)">
+    <!-- Solid Wood Platform Slats Base -->
+    <rect x="0" y="274" width="430" height="28" rx="6" fill="#7A4E2D"/>
+    <rect x="0" y="274" width="430" height="7" rx="3" fill="#A66332" opacity="0.7"/>
+
+    <!-- Layer 4: 6" Supportive Botanical Core -->
+    <rect x="10" y="168" width="410" height="106" rx="8" fill="url(#coreGrad)" stroke="#B89B6B" stroke-width="1.5"/>
+    <!-- Pin-core ventilation dots in core -->
+    <g fill="#A88959" opacity="0.55">
+      <circle cx="42" cy="202" r="5"/><circle cx="78" cy="202" r="5"/><circle cx="114" cy="202" r="5"/><circle cx="150" cy="202" r="5"/><circle cx="186" cy="202" r="5"/><circle cx="222" cy="202" r="5"/><circle cx="258" cy="202" r="5"/><circle cx="294" cy="202" r="5"/><circle cx="330" cy="202" r="5"/><circle cx="366" cy="202" r="5"/><circle cx="394" cy="202" r="5"/>
+      <circle cx="60" cy="238" r="5"/><circle cx="96" cy="238" r="5"/><circle cx="132" cy="238" r="5"/><circle cx="168" cy="238" r="5"/><circle cx="204" cy="238" r="5"/><circle cx="240" cy="238" r="5"/><circle cx="276" cy="238" r="5"/><circle cx="312" cy="238" r="5"/><circle cx="348" cy="238" r="5"/><circle cx="384" cy="238" r="5"/>
+    </g>
+
+    <!-- Layer 3: Plush Natural Talalay Latex Comfort Layer -->
+    <rect x="10" y="98" width="410" height="68" rx="8" fill="url(#talalayGrad)" stroke="#D4BC91" stroke-width="1.5"/>
+    <g fill="#BA9E6B" opacity="0.6">
+      <circle cx="38" cy="132" r="4"/><circle cx="68" cy="132" r="4"/><circle cx="98" cy="132" r="4"/><circle cx="128" cy="132" r="4"/><circle cx="158" cy="132" r="4"/><circle cx="188" cy="132" r="4"/><circle cx="218" cy="132" r="4"/><circle cx="248" cy="132" r="4"/><circle cx="278" cy="132" r="4"/><circle cx="308" cy="132" r="4"/><circle cx="338" cy="132" r="4"/><circle cx="368" cy="132" r="4"/><circle cx="396" cy="132" r="4"/>
+    </g>
+
+    <!-- Layer 2: Organic Wool Flame Barrier -->
+    <rect x="10" y="54" width="410" height="42" rx="8" fill="url(#woolGrad)" stroke="#D5CBB5" stroke-width="1.5"/>
+    <path d="M24 75 Q44 65 64 75 T104 75 T144 75 T184 75 T224 75 T264 75 T304 75 T344 75 T384 75 T406 75" fill="none" stroke="#BFA984" stroke-width="2" opacity="0.7"/>
+
+    <!-- Layer 1: Quilted Unbleached Organic Cotton Cover -->
+    <path d="M10 26 C10 10 24 4 42 4 L388 4 C406 4 420 10 420 26 L420 52 L10 52 Z" fill="url(#cottonTop)" stroke="#DDD4C3" stroke-width="1.5"/>
+    <path d="M40 28 L80 28 M120 28 L160 28 M200 28 L240 28 M280 28 L320 28 M360 28 L390 28" stroke="#CFC4B0" stroke-width="2" stroke-linecap="round"/>
+    <!-- Hand-tufting accents -->
+    <g fill="#3A5741">
+      <circle cx="100" cy="28" r="3.5"/><circle cx="215" cy="28" r="3.5"/><circle cx="330" cy="28" r="3.5"/>
+    </g>
+  </g>
+
+  <!-- Callout Connectors & Labels -->
+  <g font-family="Plus Jakarta Sans, Arial, sans-serif">
+    <!-- 1 Cotton -->
+    <line x1="482" y1="214" x2="516" y2="214" stroke="#1E2E1D" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <circle cx="482" cy="214" r="4" fill="#1E2E1D"/>
+    <text x="526" y="210" fill="#1E2E1D" font-size="14" font-weight="700">1. Organic Cotton Knit</text>
+    <text x="526" y="228" fill="#6E655B" font-size="12.5">Unbleached, breathable &amp; soft</text>
+
+    <!-- 2 Wool -->
+    <line x1="482" y1="262" x2="516" y2="262" stroke="#3A5741" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <circle cx="482" cy="262" r="4" fill="#3A5741"/>
+    <text x="526" y="258" fill="#1E2E1D" font-size="14" font-weight="700">2. Pure Organic Wool Barrier</text>
+    <text x="526" y="276" fill="#6E655B" font-size="12.5">Natural flame shield · Zero fiberglass</text>
+
+    <!-- 3 Talalay -->
+    <line x1="482" y1="318" x2="516" y2="318" stroke="#A66332" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <circle cx="482" cy="318" r="4" fill="#A66332"/>
+    <text x="526" y="314" fill="#1E2E1D" font-size="14" font-weight="700">3. 100% Natural Talalay Latex</text>
+    <text x="526" y="332" fill="#6E655B" font-size="12.5">Open-cell airflow &amp; instant relief</text>
+
+    <!-- 4 Core -->
+    <line x1="482" y1="406" x2="516" y2="406" stroke="#7A4E2D" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <circle cx="482" cy="406" r="4" fill="#7A4E2D"/>
+    <text x="526" y="402" fill="#1E2E1D" font-size="14" font-weight="700">4. Botanical Support Core</text>
+    <text x="526" y="420" fill="#6E655B" font-size="12.5">6" Natural Latex or Soy-Airflow Core</text>
+  </g>
+
+  <!-- Footer Warranty Pill -->
+  <g transform="translate(56, 526)">
+    <rect width="688" height="42" rx="10" fill="#FFFFFF" stroke="#DFD6C7"/>
+    <text x="24" y="26" fill="#1E2E1D" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="13" font-weight="700">✓ Up to 20-Year Local SLC Warranty</text>
+    <text x="292" y="26" fill="#3A5741" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="13" font-weight="600">✓ Adjustable-Base Ready</text>
+    <text x="488" y="26" fill="#7A4E2D" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="13" font-weight="600">✓ Test in SLC Showroom</text>
+  </g>
+</svg>

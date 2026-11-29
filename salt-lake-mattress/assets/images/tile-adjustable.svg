@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" role="img" aria-label="Adjustable power bed base elevated in Zero-Gravity position">
+  <defs>
+    <linearGradient id="tNightBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E2E1D"/>
+      <stop offset="100%" stop-color="#2D422C"/>
+    </linearGradient>
+    <radialGradient id="tGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D8A75E" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#D8A75E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tMatt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FDFBF7"/>
+      <stop offset="100%" stop-color="#E9DFCE"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="540" fill="url(#tNightBg)"/>
+  <ellipse cx="400" cy="348" rx="310" ry="44" fill="url(#tGlow)"/>
+  <g transform="translate(105, 86)">
+    <!-- Legs -->
+    <rect x="52" y="218" width="14" height="52" rx="3" fill="#465745"/>
+    <rect x="272" y="218" width="14" height="52" rx="3" fill="#465745"/>
+    <rect x="526" y="218" width="14" height="52" rx="3" fill="#465745"/>
+    <!-- Frame & Motors -->
+    <rect x="46" y="204" width="504" height="16" rx="5" fill="#131D12" stroke="#536851" stroke-width="1.5"/>
+    <rect x="172" y="194" width="76" height="18" rx="4" fill="#D8A75E" opacity="0.9"/>
+    <rect x="374" y="194" width="70" height="18" rx="4" fill="#D8A75E" opacity="0.9"/>
+    <!-- Upholstered Deck -->
+    <path d="M36 92 L182 184 L322 184 L448 134 L556 164 L548 188 L448 160 L328 206 L174 206 L22 110 Z" fill="#4A433B" stroke="#786F65" stroke-width="2"/>
+    <!-- Flexing Organic Mattress -->
+    <path d="M58 46 L196 134 L318 134 L448 84 L568 118 C576 121 580 130 577 139 L568 166 C565 174 556 177 548 175 L448 144 L324 188 L180 188 L34 94 C27 89 25 80 30 72 L46 48 C50 43 54 43 58 46 Z" fill="url(#tMatt)" stroke="#D4C9B8" stroke-width="2"/>
+    <!-- Pillow -->
+    <ellipse cx="104" cy="48" rx="50" ry="19" transform="rotate(32 104 48)" fill="#FFFFFF" stroke="#DDD4C3" stroke-width="1.5"/>
+  </g>
+</svg>

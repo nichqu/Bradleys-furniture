@@ -560,7 +560,7 @@
         variant: "Natural Latex / Organic Wool & Cotton",
         finish: "Showroom Sleep Specialist Fitting",
         price: null,
-        image: "assets/images/mattress-organic.jpg"
+        image: "assets/images/pc-mattress.jpg"
       });
       openQuoteDrawer();
     });

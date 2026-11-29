@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" role="img" aria-label="Layered natural organic latex mattress toppers and breathable cotton pillows">
+  <defs>
+    <linearGradient id="tWarmBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EAEFE8"/>
+      <stop offset="55%" stop-color="#DDD6C7"/>
+      <stop offset="100%" stop-color="#9A886D"/>
+    </linearGradient>
+    <filter id="tShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1E2E1D" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="540" fill="url(#tWarmBg)"/>
+  <circle cx="660" cy="110" r="150" fill="#F9F6F1" opacity="0.45"/>
+
+  <g transform="translate(115, 72)" filter="url(#tShadow)">
+    <!-- Plump Natural Latex Pillows -->
+    <rect x="65" y="18" width="215" height="96" rx="44" fill="#FFFFFF" stroke="#DDD4C3" stroke-width="2"/>
+    <path d="M102 66 Q172 48 242 66" fill="none" stroke="#D5CBB7" stroke-width="2.5" stroke-linecap="round"/>
+
+    <rect x="296" y="24" width="210" height="90" rx="42" fill="#F9F6F1" stroke="#D6CCB8" stroke-width="2"/>
+    <path d="M332 69 Q400 52 468 69" fill="none" stroke="#CFC4AE" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Stacked 3-inch + 2-inch + 1-inch Natural Latex Toppers -->
+    <rect x="24" y="128" width="522" height="56" rx="14" fill="#F4EAD2" stroke="#D1BA8E" stroke-width="2"/>
+    <g fill="#BFA472" opacity="0.65">
+      <circle cx="64" cy="156" r="5"/><circle cx="104" cy="156" r="5"/><circle cx="144" cy="156" r="5"/><circle cx="184" cy="156" r="5"/><circle cx="224" cy="156" r="5"/><circle cx="264" cy="156" r="5"/><circle cx="304" cy="156" r="5"/><circle cx="344" cy="156" r="5"/><circle cx="384" cy="156" r="5"/><circle cx="424" cy="156" r="5"/><circle cx="464" cy="156" r="5"/><circle cx="504" cy="156" r="5"/>
+    </g>
+
+    <rect x="12" y="190" width="546" height="72" rx="16" fill="#FAF6EE" stroke="#DDD4C4" stroke-width="2"/>
+    <path d="M40 226 Q85 212 130 226 T220 226 T310 226 T400 226 T490 226 T530 226" fill="none" stroke="#C8B99D" stroke-width="2.2"/>
+
+    <!-- Warm Timber Bench -->
+    <rect x="0" y="264" width="570" height="28" rx="6" fill="#7A4E2D"/>
+    <rect x="0" y="264" width="570" height="7" rx="3" fill="#A66332" opacity="0.75"/>
+  </g>
+</svg>
